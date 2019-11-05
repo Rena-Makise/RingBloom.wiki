@@ -1,3 +1,5 @@
+## DB 기본 구조
+
 ### BOARD DB
 
 + `board_idx` : `PRIMARY_KEY` 글 번호
