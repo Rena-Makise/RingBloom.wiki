@@ -15,7 +15,7 @@
 ### t_file
 
 + `idx` : `PRIMARY_KEY` 일련번호
-+ `board_idx` : `Foreign_KEY` 게시글 번호
++ `board_idx` : `FOREIGN_KEY` 게시글 번호
 + `original_file_name` : 원본 파일 이름
 + `stored_file_path` : 파일 저장 경로
 + `file_size` : 파일 크기
