@@ -19,7 +19,7 @@
 + `creator_id` : 작성자
 + `contents` : 댓글내용
 + `created_datetime` : 작성시간
-+ + `updated_datetime` : 수정시간
++ `updated_datetime` : 수정시간
 
 ### t_file
 
