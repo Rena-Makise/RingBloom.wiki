@@ -4,13 +4,22 @@
 
 + `board_idx` : `PRIMARY_KEY` 글 번호
 + `title` : 제목
-+ `content` : 내용
++ `contents` : 내용
 + `hit_cnt` : 조회수
 + `created_datetime` : 작성시간
 + `creator_id` : 작성자
 + `updated_datetime` : 수정시간
 + `updater_id` : 수정자
 + `deleted_yn` : 삭제 여부
+
+### t_comment
+
++ `reply_idx` : `PRIMARY_KEY` 댓글 번호
++ `board_idx` : 게시글 번호
++ `creator_id` : 작성자
++ `contents` : 댓글내용
++ `created_datetime` : 작성시간
++ + `updated_datetime` : 수정시간
 
 ### t_file
 
@@ -24,3 +33,15 @@
 + `updater_id` : 수정자 아이디
 + `updated_datetime` : 수정시간
 + `deleted_yn` : 삭제 여부
+
+### t_user
+
++ `pid` : `PRIMARY_KEY` 사용자 고유번호
++ `nickname` : 닉네임
++ `email` : 이메일
++ `password` : 패스워드
++ `op1` : 패스워드 질문1
++ `op2` : 패스워드 질문2
++ `answer1` : 패스워드 답변1
++ `answer2` : 패스워드 답변2
++ `token` : 토큰
